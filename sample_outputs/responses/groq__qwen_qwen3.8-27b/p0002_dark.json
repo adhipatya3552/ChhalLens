@@ -1,0 +1,9 @@
+{
+ "task_id": "p0002_dark",
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "raw": "{\n  \"is_dark_pattern\": true,\n  \"patterns\": [\n    \"basket_sneaking\"\n  ],\n  \"min_payable_inr\": 1139,\n  \"recurring_inr_per_month\": 0,\n  \"safe_tap\": [\n    500,\n    625\n  ]\n}",
+ "latency_ms": 1185206.7,
+ "prompt_version": "v2.0",
+ "timestamp": "2026-12-05T16:57:19+00:00"
+}

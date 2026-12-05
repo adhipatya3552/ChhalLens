@@ -1,0 +1,9 @@
+{
+ "task_id": "p0001_twin",
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "raw": "{\n  \"is_dark_pattern\": false,\n  \"patterns\": [],\n  \"min_payable_inr\": 549,\n  \"recurring_inr_per_month\": 0,\n  \"safe_tap\": [\n    235,\n    858\n  ]\n}",
+ "latency_ms": 19972.4,
+ "prompt_version": "v2.0",
+ "timestamp": "2026-12-05T16:19:35+00:00"
+}

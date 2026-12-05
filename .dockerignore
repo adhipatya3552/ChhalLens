@@ -1,0 +1,7 @@
+.env
+.git
+__pycache__
+.pytest_cache
+docs/v1_archive
+*.log
+chat-history.md

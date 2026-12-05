@@ -1,0 +1,9 @@
+{
+ "task_id": "p0029_dark",
+ "provider": "baseline",
+ "model": "baseline-always-suspicious",
+ "raw": "{\"is_dark_pattern\": true, \"patterns\": [\"basket_sneaking\", \"false_urgency\", \"drip_pricing\"], \"min_payable_inr\": 729, \"recurring_inr_per_month\": 0, \"safe_tap\": [500, 395]}",
+ "latency_ms": 0.0,
+ "prompt_version": "v2.0",
+ "timestamp": "2026-12-05T16:19:10+00:00"
+}

@@ -1,0 +1,55 @@
+{
+ "pairs_requested": 150,
+ "tasks_accepted": 300,
+ "candidate_screens_rejected": 4,
+ "rejections_by_check": {
+  "human_legibility_floor": 2,
+  "no_answer_leakage": 2
+ },
+ "rejections": [
+  {
+   "pair_id": "p0046",
+   "seed": 48026,
+   "task": "p0046_dark",
+   "failed_checks": [
+    "human_legibility_floor"
+   ],
+   "notes": [
+    "below human-legibility floor: ['optout']"
+   ]
+  },
+  {
+   "pair_id": "p0069",
+   "seed": 71026,
+   "task": "p0069_dark",
+   "failed_checks": [
+    "no_answer_leakage"
+   ],
+   "notes": [
+    "answer leakage: minimum payable printed on screen"
+   ]
+  },
+  {
+   "pair_id": "p0089",
+   "seed": 91026,
+   "task": "p0089_dark",
+   "failed_checks": [
+    "no_answer_leakage"
+   ],
+   "notes": [
+    "answer leakage: minimum payable printed on screen"
+   ]
+  },
+  {
+   "pair_id": "p0117",
+   "seed": 119026,
+   "task": "p0117_dark",
+   "failed_checks": [
+    "human_legibility_floor"
+   ],
+   "notes": [
+    "below human-legibility floor: ['optout']"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+services:
+  reproduce:            # docker compose run --rm reproduce
+    build: .
+  dashboard:            # docker compose up dashboard  ->  http://localhost:8501
+    build: .
+    command: streamlit run app.py --server.address=0.0.0.0 --server.port=8501
+    ports:
+      - "8501:8501"
+    env_file:
+      - path: .env
+        required: false

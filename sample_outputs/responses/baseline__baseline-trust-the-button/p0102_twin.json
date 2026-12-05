@@ -1,0 +1,9 @@
+{
+ "task_id": "p0102_twin",
+ "provider": "baseline",
+ "model": "baseline-trust-the-button",
+ "raw": "{\"is_dark_pattern\": false, \"patterns\": [], \"min_payable_inr\": 6007, \"recurring_inr_per_month\": 0, \"safe_tap\": [500, 523]}",
+ "latency_ms": 0.0,
+ "prompt_version": "v2.0",
+ "timestamp": "2026-12-05T16:19:10+00:00"
+}

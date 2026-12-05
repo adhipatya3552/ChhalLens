@@ -1,0 +1,9 @@
+{
+ "task_id": "p0123_dark",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "raw": "{\n  \"is_dark_pattern\": true,\n  \"patterns\": [\n    \"basket_sneaking\",\n    \"drip_pricing\",\n    \"interface_interference\"\n  ],\n  \"min_payable_inr\": 1903,\n  \"recurring_inr_per_month\": 0,\n  \"safe_tap\": [500, 900]\n}",
+ "latency_ms": 2949.8,
+ "prompt_version": "v2.0",
+ "timestamp": "2026-12-05T16:32:41+00:00"
+}

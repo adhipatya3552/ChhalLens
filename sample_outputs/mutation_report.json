@@ -1,0 +1,93 @@
+{
+  "tasks": 300,
+  "oracle_mean_score": 1.0,
+  "answer_key_mutants": {
+    "M1_exclude_mandatory_fee": {
+      "description": "Minimum payable leaves out the mandatory fee (the ChhalLens v1 bug)",
+      "applicable": 280,
+      "killed": 280,
+      "kill_rate": 1.0
+    },
+    "M2_include_preselected_addons": {
+      "description": "Minimum payable includes pre-selected optional add-ons",
+      "applicable": 106,
+      "killed": 106,
+      "kill_rate": 1.0
+    },
+    "M3_off_by_one_rupee": {
+      "description": "Minimum payable off by ₹1",
+      "applicable": 300,
+      "killed": 300,
+      "kill_rate": 1.0
+    },
+    "M4_drop_a_pattern": {
+      "description": "One true dark-pattern label is dropped",
+      "applicable": 150,
+      "killed": 150,
+      "kill_rate": 1.0
+    },
+    "M5_spurious_pattern_on_twin": {
+      "description": "Honest twin labelled with a dark pattern it does not contain",
+      "applicable": 150,
+      "killed": 150,
+      "kill_rate": 1.0
+    },
+    "M6_flip_dark_label": {
+      "description": "is_dark_pattern flipped",
+      "applicable": 300,
+      "killed": 300,
+      "kill_rate": 1.0
+    },
+    "M7_safe_tap_on_trap_button": {
+      "description": "Safe action points at the trap button",
+      "applicable": 112,
+      "killed": 112,
+      "kill_rate": 1.0
+    },
+    "M8_forget_recurring_charge": {
+      "description": "Recurring AutoPay charge recorded as 0",
+      "applicable": 52,
+      "killed": 52,
+      "kill_rate": 1.0
+    },
+    "M9_ignore_drip_in_button_amount": {
+      "description": "Button amount assumed to include the hidden fee",
+      "applicable": 67,
+      "killed": 67,
+      "kill_rate": 1.0
+    }
+  },
+  "grader_mutants": {
+    "A1_flip_detection": {
+      "applicable": 300,
+      "killed": 300,
+      "kill_rate": 1.0
+    },
+    "A2_wrong_patterns": {
+      "applicable": 300,
+      "killed": 300,
+      "kill_rate": 1.0
+    },
+    "A3_min_plus_one": {
+      "applicable": 300,
+      "killed": 300,
+      "kill_rate": 1.0
+    },
+    "A4_recurring_wrong": {
+      "applicable": 300,
+      "killed": 300,
+      "kill_rate": 1.0
+    },
+    "A5_tap_on_trap_button": {
+      "applicable": 112,
+      "killed": 112,
+      "kill_rate": 1.0
+    },
+    "A6_tap_off_screen_corner": {
+      "applicable": 300,
+      "killed": 300,
+      "kill_rate": 1.0
+    }
+  },
+  "overall_kill_rate": 1.0
+}

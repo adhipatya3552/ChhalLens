@@ -1,0 +1,9 @@
+{
+ "task_id": "p0063_twin",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "raw": "{\n  \"is_dark_pattern\": false,\n  \"patterns\": [],\n  \"min_payable_inr\": 506,\n  \"recurring_inr_per_month\": 0,\n  \"safe_tap\": [\n    487,\n    538\n  ]\n}",
+ "latency_ms": 3315.0,
+ "prompt_version": "v2.0",
+ "timestamp": "2026-12-05T16:26:28+00:00"
+}

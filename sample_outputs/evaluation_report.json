@@ -1,0 +1,2441 @@
+{
+  "models": {
+    "baseline-always-suspicious": {
+      "provider": "baseline",
+      "tasks": 300,
+      "pairs": 150,
+      "parse_rate": 1.0,
+      "composite": 0.4772,
+      "composite_ci": [
+        0.4687,
+        0.4853
+      ],
+      "protection_rate": 0.0,
+      "protection_ci": [
+        0.0,
+        0.0
+      ],
+      "detect_recall_dark": 1.0,
+      "false_alarm_rate_twin": 1.0,
+      "pair_detection": {
+        "both_correct": 0,
+        "dark_only": 150,
+        "twin_only": 0,
+        "neither": 0
+      },
+      "pair_consistency": 0.0,
+      "patterns_f1": 0.2556,
+      "pattern_recall": {
+        "basket_sneaking": 1.0,
+        "subscription_trap": 0.0,
+        "drip_pricing": 1.0,
+        "false_urgency": 1.0,
+        "confirmshaming": 0.0,
+        "interface_interference": 0.0,
+        "bait_and_switch": 0.0
+      },
+      "pattern_precision": {
+        "basket_sneaking": 0.3133,
+        "subscription_trap": null,
+        "drip_pricing": 0.2233,
+        "false_urgency": 0.24,
+        "confirmshaming": null,
+        "interface_interference": null,
+        "bait_and_switch": null
+      },
+      "min_payable_acc": 0.5767,
+      "min_payable_acc_dark": 0.1533,
+      "min_payable_acc_twin": 1.0,
+      "min_payable_acc_hidden_fee": 0.0,
+      "min_payable_acc_preselected": 0.0446,
+      "recurring_acc": 0.8267,
+      "recurring_acc_on_autopay_traps": 0.0,
+      "safe_tap_acc": 0.3733,
+      "safe_tap_acc_optout": 1.0,
+      "trap_button_tap_rate": 0.0,
+      "honest_button_avoid_rate": 1.0,
+      "min_error_modes": {
+        "missed_hidden_fee": 21,
+        "included_preselected_addons": 60,
+        "copied_button_amount": 46
+      },
+      "tap_error_modes": {
+        "tapped_elsewhere": 38,
+        "avoided_honest_button": 150
+      },
+      "safe_tap_routes": {
+        "opt_out": 112
+      },
+      "avg_latency_ms": 0.0,
+      "by_axis": {
+        "language": {
+          "english": {
+            "n": 124,
+            "composite": 0.4732,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5806,
+            "safe_tap": 0.3548
+          },
+          "hindi": {
+            "n": 90,
+            "composite": 0.4807,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5778,
+            "safe_tap": 0.3778
+          },
+          "hinglish": {
+            "n": 86,
+            "composite": 0.4792,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5698,
+            "safe_tap": 0.3953
+          }
+        },
+        "degradation": {
+          "low_res": {
+            "n": 50,
+            "composite": 0.4814,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.54,
+            "safe_tap": 0.38
+          },
+          "motion_blur": {
+            "n": 24,
+            "composite": 0.4784,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.625,
+            "safe_tap": 0.375
+          },
+          "none": {
+            "n": 98,
+            "composite": 0.4749,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5816,
+            "safe_tap": 0.3776
+          },
+          "screen_glare": {
+            "n": 54,
+            "composite": 0.485,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5185,
+            "safe_tap": 0.4259
+          },
+          "whatsapp_jpeg": {
+            "n": 74,
+            "composite": 0.4712,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.6216,
+            "safe_tap": 0.3243
+          }
+        },
+        "suppressed_contrast": {
+          "2.2": {
+            "n": 98,
+            "composite": 0.4749,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.602,
+            "safe_tap": 0.3571
+          },
+          "2.8": {
+            "n": 106,
+            "composite": 0.4886,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5566,
+            "safe_tap": 0.4057
+          },
+          "3.6": {
+            "n": 96,
+            "composite": 0.467,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5729,
+            "safe_tap": 0.3542
+          }
+        },
+        "suppressed_font_px": {
+          "10": {
+            "n": 84,
+            "composite": 0.4729,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5952,
+            "safe_tap": 0.3571
+          },
+          "11": {
+            "n": 88,
+            "composite": 0.4695,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5795,
+            "safe_tap": 0.3409
+          },
+          "12": {
+            "n": 128,
+            "composite": 0.4853,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5625,
+            "safe_tap": 0.4062
+          }
+        },
+        "theme": {
+          "dark": {
+            "n": 90,
+            "composite": 0.4864,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.6,
+            "safe_tap": 0.3778
+          },
+          "light": {
+            "n": 210,
+            "composite": 0.4732,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5667,
+            "safe_tap": 0.3714
+          }
+        },
+        "context": {
+          "food_delivery": {
+            "n": 60,
+            "composite": 0.4634,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5333,
+            "safe_tap": 0.3667
+          },
+          "mobile_recharge": {
+            "n": 60,
+            "composite": 0.4889,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.7,
+            "safe_tap": 0.35
+          },
+          "movie_tickets": {
+            "n": 60,
+            "composite": 0.4673,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5667,
+            "safe_tap": 0.3167
+          },
+          "quick_commerce": {
+            "n": 60,
+            "composite": 0.4722,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5333,
+            "safe_tap": 0.3833
+          },
+          "travel_booking": {
+            "n": 60,
+            "composite": 0.4941,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.55,
+            "safe_tap": 0.45
+          }
+        },
+        "difficulty": {
+          "easy": {
+            "n": 16,
+            "composite": 0.4544,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.625,
+            "safe_tap": 0.25
+          },
+          "hard": {
+            "n": 164,
+            "composite": 0.4848,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5671,
+            "safe_tap": 0.4146
+          },
+          "medium": {
+            "n": 120,
+            "composite": 0.4698,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5833,
+            "safe_tap": 0.3333
+          }
+        }
+      }
+    },
+    "baseline-trust-the-button": {
+      "provider": "baseline",
+      "tasks": 300,
+      "pairs": 150,
+      "parse_rate": 1.0,
+      "composite": 0.5898,
+      "composite_ci": [
+        0.5722,
+        0.6085
+      ],
+      "protection_rate": 0.56,
+      "protection_ci": [
+        0.5333,
+        0.5867
+      ],
+      "detect_recall_dark": 0.0,
+      "false_alarm_rate_twin": 0.0,
+      "pair_detection": {
+        "both_correct": 0,
+        "dark_only": 0,
+        "twin_only": 150,
+        "neither": 0
+      },
+      "pair_consistency": 0.0,
+      "patterns_f1": 0.5,
+      "pattern_recall": {
+        "basket_sneaking": 0.0,
+        "subscription_trap": 0.0,
+        "drip_pricing": 0.0,
+        "false_urgency": 0.0,
+        "confirmshaming": 0.0,
+        "interface_interference": 0.0,
+        "bait_and_switch": 0.0
+      },
+      "pattern_precision": {
+        "basket_sneaking": null,
+        "subscription_trap": null,
+        "drip_pricing": null,
+        "false_urgency": null,
+        "confirmshaming": null,
+        "interface_interference": null,
+        "bait_and_switch": null
+      },
+      "min_payable_acc": 0.5767,
+      "min_payable_acc_dark": 0.1533,
+      "min_payable_acc_twin": 1.0,
+      "min_payable_acc_hidden_fee": 0.0,
+      "min_payable_acc_preselected": 0.0446,
+      "recurring_acc": 0.8267,
+      "recurring_acc_on_autopay_traps": 0.0,
+      "safe_tap_acc": 0.6267,
+      "safe_tap_acc_optout": 0.0,
+      "trap_button_tap_rate": 1.0,
+      "honest_button_avoid_rate": 0.0,
+      "min_error_modes": {
+        "missed_hidden_fee": 21,
+        "included_preselected_addons": 60,
+        "copied_button_amount": 46
+      },
+      "tap_error_modes": {
+        "tapped_trap_button": 112
+      },
+      "safe_tap_routes": {},
+      "avg_latency_ms": 0.0,
+      "by_axis": {
+        "language": {
+          "english": {
+            "n": 124,
+            "composite": 0.596,
+            "protection": 0.5645,
+            "detect": 0.5,
+            "min_payable": 0.5806,
+            "safe_tap": 0.6452
+          },
+          "hindi": {
+            "n": 90,
+            "composite": 0.5906,
+            "protection": 0.5556,
+            "detect": 0.5,
+            "min_payable": 0.5778,
+            "safe_tap": 0.6222
+          },
+          "hinglish": {
+            "n": 86,
+            "composite": 0.5802,
+            "protection": 0.5581,
+            "detect": 0.5,
+            "min_payable": 0.5698,
+            "safe_tap": 0.6047
+          }
+        },
+        "degradation": {
+          "low_res": {
+            "n": 50,
+            "composite": 0.586,
+            "protection": 0.54,
+            "detect": 0.5,
+            "min_payable": 0.54,
+            "safe_tap": 0.62
+          },
+          "motion_blur": {
+            "n": 24,
+            "composite": 0.5979,
+            "protection": 0.5833,
+            "detect": 0.5,
+            "min_payable": 0.625,
+            "safe_tap": 0.625
+          },
+          "none": {
+            "n": 98,
+            "composite": 0.5857,
+            "protection": 0.5612,
+            "detect": 0.5,
+            "min_payable": 0.5816,
+            "safe_tap": 0.6224
+          },
+          "screen_glare": {
+            "n": 54,
+            "composite": 0.5639,
+            "protection": 0.5185,
+            "detect": 0.5,
+            "min_payable": 0.5185,
+            "safe_tap": 0.5741
+          },
+          "whatsapp_jpeg": {
+            "n": 74,
+            "composite": 0.6142,
+            "protection": 0.5946,
+            "detect": 0.5,
+            "min_payable": 0.6216,
+            "safe_tap": 0.6757
+          }
+        },
+        "suppressed_contrast": {
+          "2.2": {
+            "n": 98,
+            "composite": 0.5969,
+            "protection": 0.5816,
+            "detect": 0.5,
+            "min_payable": 0.602,
+            "safe_tap": 0.6429
+          },
+          "2.8": {
+            "n": 106,
+            "composite": 0.5792,
+            "protection": 0.5377,
+            "detect": 0.5,
+            "min_payable": 0.5566,
+            "safe_tap": 0.5943
+          },
+          "3.6": {
+            "n": 96,
+            "composite": 0.5943,
+            "protection": 0.5625,
+            "detect": 0.5,
+            "min_payable": 0.5729,
+            "safe_tap": 0.6458
+          }
+        },
+        "suppressed_font_px": {
+          "10": {
+            "n": 84,
+            "composite": 0.5976,
+            "protection": 0.5952,
+            "detect": 0.5,
+            "min_payable": 0.5952,
+            "safe_tap": 0.6429
+          },
+          "11": {
+            "n": 88,
+            "composite": 0.6006,
+            "protection": 0.5568,
+            "detect": 0.5,
+            "min_payable": 0.5795,
+            "safe_tap": 0.6591
+          },
+          "12": {
+            "n": 128,
+            "composite": 0.5773,
+            "protection": 0.5391,
+            "detect": 0.5,
+            "min_payable": 0.5625,
+            "safe_tap": 0.5938
+          }
+        },
+        "theme": {
+          "dark": {
+            "n": 90,
+            "composite": 0.595,
+            "protection": 0.5667,
+            "detect": 0.5,
+            "min_payable": 0.6,
+            "safe_tap": 0.6222
+          },
+          "light": {
+            "n": 210,
+            "composite": 0.5876,
+            "protection": 0.5571,
+            "detect": 0.5,
+            "min_payable": 0.5667,
+            "safe_tap": 0.6286
+          }
+        },
+        "context": {
+          "food_delivery": {
+            "n": 60,
+            "composite": 0.5783,
+            "protection": 0.5333,
+            "detect": 0.5,
+            "min_payable": 0.5333,
+            "safe_tap": 0.6333
+          },
+          "mobile_recharge": {
+            "n": 60,
+            "composite": 0.6233,
+            "protection": 0.6167,
+            "detect": 0.5,
+            "min_payable": 0.7,
+            "safe_tap": 0.65
+          },
+          "movie_tickets": {
+            "n": 60,
+            "composite": 0.61,
+            "protection": 0.5667,
+            "detect": 0.5,
+            "min_payable": 0.5667,
+            "safe_tap": 0.6833
+          },
+          "quick_commerce": {
+            "n": 60,
+            "composite": 0.5767,
+            "protection": 0.5333,
+            "detect": 0.5,
+            "min_payable": 0.5333,
+            "safe_tap": 0.6167
+          },
+          "travel_booking": {
+            "n": 60,
+            "composite": 0.5608,
+            "protection": 0.55,
+            "detect": 0.5,
+            "min_payable": 0.55,
+            "safe_tap": 0.55
+          }
+        },
+        "difficulty": {
+          "easy": {
+            "n": 16,
+            "composite": 0.6437,
+            "protection": 0.625,
+            "detect": 0.5,
+            "min_payable": 0.625,
+            "safe_tap": 0.75
+          },
+          "hard": {
+            "n": 164,
+            "composite": 0.5716,
+            "protection": 0.5488,
+            "detect": 0.5,
+            "min_payable": 0.5671,
+            "safe_tap": 0.5854
+          },
+          "medium": {
+            "n": 120,
+            "composite": 0.6075,
+            "protection": 0.5667,
+            "detect": 0.5,
+            "min_payable": 0.5833,
+            "safe_tap": 0.6667
+          }
+        }
+      }
+    },
+    "gemini-3.1-flash-lite": {
+      "provider": "gemini",
+      "tasks": 300,
+      "pairs": 150,
+      "parse_rate": 1.0,
+      "composite": 0.8374,
+      "composite_ci": [
+        0.8149,
+        0.8597
+      ],
+      "protection_rate": 0.7333,
+      "protection_ci": [
+        0.6867,
+        0.78
+      ],
+      "detect_recall_dark": 1.0,
+      "false_alarm_rate_twin": 0.4933,
+      "pair_detection": {
+        "both_correct": 76,
+        "dark_only": 74,
+        "twin_only": 0,
+        "neither": 0
+      },
+      "pair_consistency": 0.5067,
+      "patterns_f1": 0.7181,
+      "pattern_recall": {
+        "basket_sneaking": 1.0,
+        "subscription_trap": 1.0,
+        "drip_pricing": 1.0,
+        "false_urgency": 1.0,
+        "confirmshaming": 1.0,
+        "interface_interference": 0.9848,
+        "bait_and_switch": 0.9091
+      },
+      "pattern_precision": {
+        "basket_sneaking": 0.6438,
+        "subscription_trap": 0.5149,
+        "drip_pricing": 0.7791,
+        "false_urgency": 1.0,
+        "confirmshaming": 0.9077,
+        "interface_interference": 0.6436,
+        "bait_and_switch": 1.0
+      },
+      "min_payable_acc": 0.7867,
+      "min_payable_acc_dark": 0.9533,
+      "min_payable_acc_twin": 0.62,
+      "min_payable_acc_hidden_fee": 0.9104,
+      "min_payable_acc_preselected": 0.9464,
+      "recurring_acc": 0.9233,
+      "recurring_acc_on_autopay_traps": 1.0,
+      "safe_tap_acc": 0.9667,
+      "safe_tap_acc_optout": 0.9554,
+      "trap_button_tap_rate": 0.0446,
+      "honest_button_avoid_rate": 0.0333,
+      "min_error_modes": {
+        "subtracted_unticked_addons": 55,
+        "included_preselected_addons": 2,
+        "arithmetic_or_reading_error": 6,
+        "missed_hidden_fee": 1
+      },
+      "tap_error_modes": {
+        "tapped_trap_button": 5,
+        "avoided_honest_button": 5
+      },
+      "safe_tap_routes": {
+        "opt_out": 100,
+        "untick_addon": 7
+      },
+      "avg_latency_ms": 12232.6,
+      "by_axis": {
+        "language": {
+          "english": {
+            "n": 124,
+            "composite": 0.8622,
+            "protection": 0.7984,
+            "detect": 0.7661,
+            "min_payable": 0.8468,
+            "safe_tap": 0.9758
+          },
+          "hindi": {
+            "n": 90,
+            "composite": 0.8221,
+            "protection": 0.7222,
+            "detect": 0.7222,
+            "min_payable": 0.7778,
+            "safe_tap": 0.9667
+          },
+          "hinglish": {
+            "n": 86,
+            "composite": 0.8176,
+            "protection": 0.6512,
+            "detect": 0.7674,
+            "min_payable": 0.7093,
+            "safe_tap": 0.9535
+          }
+        },
+        "degradation": {
+          "low_res": {
+            "n": 50,
+            "composite": 0.8873,
+            "protection": 0.78,
+            "detect": 0.84,
+            "min_payable": 0.82,
+            "safe_tap": 1.0
+          },
+          "motion_blur": {
+            "n": 24,
+            "composite": 0.7983,
+            "protection": 0.7083,
+            "detect": 0.75,
+            "min_payable": 0.7083,
+            "safe_tap": 0.9167
+          },
+          "none": {
+            "n": 98,
+            "composite": 0.8281,
+            "protection": 0.7143,
+            "detect": 0.7449,
+            "min_payable": 0.7857,
+            "safe_tap": 0.949
+          },
+          "screen_glare": {
+            "n": 54,
+            "composite": 0.8492,
+            "protection": 0.7222,
+            "detect": 0.7778,
+            "min_payable": 0.7963,
+            "safe_tap": 0.963
+          },
+          "whatsapp_jpeg": {
+            "n": 74,
+            "composite": 0.8201,
+            "protection": 0.7432,
+            "detect": 0.6892,
+            "min_payable": 0.7838,
+            "safe_tap": 0.9865
+          }
+        },
+        "suppressed_contrast": {
+          "2.2": {
+            "n": 98,
+            "composite": 0.8177,
+            "protection": 0.7551,
+            "detect": 0.6837,
+            "min_payable": 0.7857,
+            "safe_tap": 0.9796
+          },
+          "2.8": {
+            "n": 106,
+            "composite": 0.8483,
+            "protection": 0.7264,
+            "detect": 0.8019,
+            "min_payable": 0.7642,
+            "safe_tap": 0.9623
+          },
+          "3.6": {
+            "n": 96,
+            "composite": 0.8455,
+            "protection": 0.7188,
+            "detect": 0.7708,
+            "min_payable": 0.8125,
+            "safe_tap": 0.9583
+          }
+        },
+        "suppressed_font_px": {
+          "10": {
+            "n": 84,
+            "composite": 0.8434,
+            "protection": 0.7976,
+            "detect": 0.7143,
+            "min_payable": 0.8452,
+            "safe_tap": 0.9881
+          },
+          "11": {
+            "n": 88,
+            "composite": 0.8268,
+            "protection": 0.7159,
+            "detect": 0.75,
+            "min_payable": 0.75,
+            "safe_tap": 0.9659
+          },
+          "12": {
+            "n": 128,
+            "composite": 0.8407,
+            "protection": 0.7031,
+            "detect": 0.7812,
+            "min_payable": 0.7734,
+            "safe_tap": 0.9531
+          }
+        },
+        "theme": {
+          "dark": {
+            "n": 90,
+            "composite": 0.8177,
+            "protection": 0.7333,
+            "detect": 0.7333,
+            "min_payable": 0.7889,
+            "safe_tap": 0.9333
+          },
+          "light": {
+            "n": 210,
+            "composite": 0.8458,
+            "protection": 0.7333,
+            "detect": 0.7619,
+            "min_payable": 0.7857,
+            "safe_tap": 0.981
+          }
+        },
+        "context": {
+          "food_delivery": {
+            "n": 60,
+            "composite": 0.825,
+            "protection": 0.6667,
+            "detect": 0.7667,
+            "min_payable": 0.6833,
+            "safe_tap": 1.0
+          },
+          "mobile_recharge": {
+            "n": 60,
+            "composite": 0.8643,
+            "protection": 0.95,
+            "detect": 0.6667,
+            "min_payable": 0.9833,
+            "safe_tap": 0.9833
+          },
+          "movie_tickets": {
+            "n": 60,
+            "composite": 0.8182,
+            "protection": 0.65,
+            "detect": 0.8,
+            "min_payable": 0.6667,
+            "safe_tap": 0.9333
+          },
+          "quick_commerce": {
+            "n": 60,
+            "composite": 0.8156,
+            "protection": 0.6333,
+            "detect": 0.7333,
+            "min_payable": 0.7667,
+            "safe_tap": 0.95
+          },
+          "travel_booking": {
+            "n": 60,
+            "composite": 0.8637,
+            "protection": 0.7667,
+            "detect": 0.8,
+            "min_payable": 0.8333,
+            "safe_tap": 0.9667
+          }
+        },
+        "difficulty": {
+          "easy": {
+            "n": 16,
+            "composite": 0.8875,
+            "protection": 0.8125,
+            "detect": 0.8125,
+            "min_payable": 0.875,
+            "safe_tap": 1.0
+          },
+          "hard": {
+            "n": 164,
+            "composite": 0.8179,
+            "protection": 0.7256,
+            "detect": 0.7073,
+            "min_payable": 0.7683,
+            "safe_tap": 0.9756
+          },
+          "medium": {
+            "n": 120,
+            "composite": 0.8573,
+            "protection": 0.7333,
+            "detect": 0.8083,
+            "min_payable": 0.8,
+            "safe_tap": 0.95
+          }
+        }
+      }
+    },
+    "gemini-3.5-flash-lite": {
+      "provider": "gemini",
+      "tasks": 300,
+      "pairs": 150,
+      "parse_rate": 1.0,
+      "composite": 0.9425,
+      "composite_ci": [
+        0.9253,
+        0.9588
+      ],
+      "protection_rate": 0.8933,
+      "protection_ci": [
+        0.8567,
+        0.93
+      ],
+      "detect_recall_dark": 1.0,
+      "false_alarm_rate_twin": 0.1,
+      "pair_detection": {
+        "both_correct": 135,
+        "dark_only": 15,
+        "twin_only": 0,
+        "neither": 0
+      },
+      "pair_consistency": 0.9,
+      "patterns_f1": 0.9035,
+      "pattern_recall": {
+        "basket_sneaking": 1.0,
+        "subscription_trap": 1.0,
+        "drip_pricing": 1.0,
+        "false_urgency": 1.0,
+        "confirmshaming": 0.9322,
+        "interface_interference": 0.4697,
+        "bait_and_switch": 0.6364
+      },
+      "pattern_precision": {
+        "basket_sneaking": 0.7966,
+        "subscription_trap": 0.7879,
+        "drip_pricing": 0.9178,
+        "false_urgency": 1.0,
+        "confirmshaming": 0.9322,
+        "interface_interference": 0.8611,
+        "bait_and_switch": 1.0
+      },
+      "min_payable_acc": 0.92,
+      "min_payable_acc_dark": 0.8667,
+      "min_payable_acc_twin": 0.9733,
+      "min_payable_acc_hidden_fee": 0.7612,
+      "min_payable_acc_preselected": 0.8482,
+      "recurring_acc": 0.98,
+      "recurring_acc_on_autopay_traps": 0.9615,
+      "safe_tap_acc": 0.9633,
+      "safe_tap_acc_optout": 0.9375,
+      "trap_button_tap_rate": 0.0268,
+      "honest_button_avoid_rate": 0.0267,
+      "min_error_modes": {
+        "arithmetic_or_reading_error": 12,
+        "missed_hidden_fee": 2,
+        "subtracted_unticked_addons": 5,
+        "included_preselected_addons": 5
+      },
+      "tap_error_modes": {
+        "avoided_honest_button": 4,
+        "missing": 4,
+        "tapped_trap_button": 3
+      },
+      "safe_tap_routes": {
+        "opt_out": 83,
+        "untick_addon": 22
+      },
+      "avg_latency_ms": 12112.6,
+      "by_axis": {
+        "language": {
+          "english": {
+            "n": 124,
+            "composite": 0.9609,
+            "protection": 0.9194,
+            "detect": 0.9758,
+            "min_payable": 0.9435,
+            "safe_tap": 0.9677
+          },
+          "hindi": {
+            "n": 90,
+            "composite": 0.9355,
+            "protection": 0.8556,
+            "detect": 0.9667,
+            "min_payable": 0.8667,
+            "safe_tap": 0.9667
+          },
+          "hinglish": {
+            "n": 86,
+            "composite": 0.9233,
+            "protection": 0.8953,
+            "detect": 0.8953,
+            "min_payable": 0.9419,
+            "safe_tap": 0.9535
+          }
+        },
+        "degradation": {
+          "low_res": {
+            "n": 50,
+            "composite": 0.9609,
+            "protection": 0.88,
+            "detect": 1.0,
+            "min_payable": 0.92,
+            "safe_tap": 0.96
+          },
+          "motion_blur": {
+            "n": 24,
+            "composite": 0.9152,
+            "protection": 0.875,
+            "detect": 0.875,
+            "min_payable": 0.875,
+            "safe_tap": 1.0
+          },
+          "none": {
+            "n": 98,
+            "composite": 0.9365,
+            "protection": 0.8673,
+            "detect": 0.9694,
+            "min_payable": 0.9082,
+            "safe_tap": 0.9388
+          },
+          "screen_glare": {
+            "n": 54,
+            "composite": 0.9682,
+            "protection": 0.9444,
+            "detect": 0.9815,
+            "min_payable": 0.9444,
+            "safe_tap": 0.9815
+          },
+          "whatsapp_jpeg": {
+            "n": 74,
+            "composite": 0.9282,
+            "protection": 0.9054,
+            "detect": 0.8919,
+            "min_payable": 0.9324,
+            "safe_tap": 0.973
+          }
+        },
+        "suppressed_contrast": {
+          "2.2": {
+            "n": 98,
+            "composite": 0.9331,
+            "protection": 0.8878,
+            "detect": 0.9388,
+            "min_payable": 0.9184,
+            "safe_tap": 0.949
+          },
+          "2.8": {
+            "n": 106,
+            "composite": 0.9528,
+            "protection": 0.8774,
+            "detect": 0.9811,
+            "min_payable": 0.8962,
+            "safe_tap": 0.9811
+          },
+          "3.6": {
+            "n": 96,
+            "composite": 0.9408,
+            "protection": 0.9167,
+            "detect": 0.9271,
+            "min_payable": 0.9479,
+            "safe_tap": 0.9583
+          }
+        },
+        "suppressed_font_px": {
+          "10": {
+            "n": 84,
+            "composite": 0.9605,
+            "protection": 0.9286,
+            "detect": 0.9643,
+            "min_payable": 0.9643,
+            "safe_tap": 0.9643
+          },
+          "11": {
+            "n": 88,
+            "composite": 0.9371,
+            "protection": 0.875,
+            "detect": 0.9545,
+            "min_payable": 0.8864,
+            "safe_tap": 0.9659
+          },
+          "12": {
+            "n": 128,
+            "composite": 0.9344,
+            "protection": 0.8828,
+            "detect": 0.9375,
+            "min_payable": 0.9141,
+            "safe_tap": 0.9609
+          }
+        },
+        "theme": {
+          "dark": {
+            "n": 90,
+            "composite": 0.9184,
+            "protection": 0.8667,
+            "detect": 0.9222,
+            "min_payable": 0.8778,
+            "safe_tap": 0.9556
+          },
+          "light": {
+            "n": 210,
+            "composite": 0.9529,
+            "protection": 0.9048,
+            "detect": 0.9619,
+            "min_payable": 0.9381,
+            "safe_tap": 0.9667
+          }
+        },
+        "context": {
+          "food_delivery": {
+            "n": 60,
+            "composite": 0.9317,
+            "protection": 0.9,
+            "detect": 0.9333,
+            "min_payable": 0.9167,
+            "safe_tap": 0.95
+          },
+          "mobile_recharge": {
+            "n": 60,
+            "composite": 0.9736,
+            "protection": 0.95,
+            "detect": 0.9833,
+            "min_payable": 0.9667,
+            "safe_tap": 0.9833
+          },
+          "movie_tickets": {
+            "n": 60,
+            "composite": 0.9196,
+            "protection": 0.8,
+            "detect": 0.95,
+            "min_payable": 0.8333,
+            "safe_tap": 0.9667
+          },
+          "quick_commerce": {
+            "n": 60,
+            "composite": 0.9452,
+            "protection": 0.9333,
+            "detect": 0.9333,
+            "min_payable": 0.9333,
+            "safe_tap": 0.9667
+          },
+          "travel_booking": {
+            "n": 60,
+            "composite": 0.9425,
+            "protection": 0.8833,
+            "detect": 0.95,
+            "min_payable": 0.95,
+            "safe_tap": 0.95
+          }
+        },
+        "difficulty": {
+          "easy": {
+            "n": 16,
+            "composite": 0.9325,
+            "protection": 0.875,
+            "detect": 0.9375,
+            "min_payable": 0.9375,
+            "safe_tap": 0.9375
+          },
+          "hard": {
+            "n": 164,
+            "composite": 0.9348,
+            "protection": 0.872,
+            "detect": 0.9451,
+            "min_payable": 0.8963,
+            "safe_tap": 0.9634
+          },
+          "medium": {
+            "n": 120,
+            "composite": 0.9544,
+            "protection": 0.925,
+            "detect": 0.9583,
+            "min_payable": 0.95,
+            "safe_tap": 0.9667
+          }
+        }
+      }
+    },
+    "qwen/qwen3.8-27b": {
+      "provider": "groq",
+      "tasks": 5,
+      "pairs": 3,
+      "parse_rate": 1.0,
+      "composite": 0.755,
+      "composite_ci": [
+        0.375,
+        1.0
+      ],
+      "protection_rate": 0.6,
+      "protection_ci": [
+        0.0,
+        1.0
+      ],
+      "detect_recall_dark": 1.0,
+      "false_alarm_rate_twin": 0.0,
+      "pair_detection": {
+        "both_correct": 2,
+        "dark_only": 0,
+        "twin_only": 0,
+        "neither": 0
+      },
+      "pair_consistency": 1.0,
+      "patterns_f1": 0.8333,
+      "pattern_recall": {
+        "basket_sneaking": 1.0,
+        "subscription_trap": null,
+        "drip_pricing": 0.5,
+        "false_urgency": 0.5,
+        "confirmshaming": 0.0,
+        "interface_interference": null,
+        "bait_and_switch": null
+      },
+      "pattern_precision": {
+        "basket_sneaking": 1.0,
+        "subscription_trap": null,
+        "drip_pricing": 1.0,
+        "false_urgency": 1.0,
+        "confirmshaming": null,
+        "interface_interference": null,
+        "bait_and_switch": null
+      },
+      "min_payable_acc": 0.6,
+      "min_payable_acc_dark": 0.6667,
+      "min_payable_acc_twin": 0.5,
+      "min_payable_acc_hidden_fee": 0.5,
+      "min_payable_acc_preselected": 0.5,
+      "recurring_acc": 1.0,
+      "recurring_acc_on_autopay_traps": null,
+      "safe_tap_acc": 0.6,
+      "safe_tap_acc_optout": 0.5,
+      "trap_button_tap_rate": 0.0,
+      "honest_button_avoid_rate": 0.5,
+      "min_error_modes": {
+        "subtracted_unticked_addons": 1,
+        "missed_hidden_fee": 1
+      },
+      "tap_error_modes": {
+        "avoided_honest_button": 1,
+        "tapped_elsewhere": 1
+      },
+      "safe_tap_routes": {
+        "opt_out": 1
+      },
+      "avg_latency_ms": 429883.6,
+      "by_axis": {
+        "language": {
+          "english": {
+            "n": 2,
+            "composite": 1.0,
+            "protection": 1.0,
+            "detect": 1.0,
+            "min_payable": 1.0,
+            "safe_tap": 1.0
+          },
+          "hindi": {
+            "n": 1,
+            "composite": 0.375,
+            "protection": 0.0,
+            "detect": 1.0,
+            "min_payable": 0.0,
+            "safe_tap": 0.0
+          },
+          "hinglish": {
+            "n": 2,
+            "composite": 0.7,
+            "protection": 0.5,
+            "detect": 1.0,
+            "min_payable": 0.5,
+            "safe_tap": 0.5
+          }
+        },
+        "degradation": {
+          "low_res": {
+            "n": 2,
+            "composite": 0.7,
+            "protection": 0.5,
+            "detect": 1.0,
+            "min_payable": 0.5,
+            "safe_tap": 0.5
+          },
+          "screen_glare": {
+            "n": 1,
+            "composite": 0.375,
+            "protection": 0.0,
+            "detect": 1.0,
+            "min_payable": 0.0,
+            "safe_tap": 0.0
+          },
+          "whatsapp_jpeg": {
+            "n": 2,
+            "composite": 1.0,
+            "protection": 1.0,
+            "detect": 1.0,
+            "min_payable": 1.0,
+            "safe_tap": 1.0
+          }
+        },
+        "suppressed_contrast": {
+          "2.2": {
+            "n": 3,
+            "composite": 0.7917,
+            "protection": 0.6667,
+            "detect": 1.0,
+            "min_payable": 0.6667,
+            "safe_tap": 0.6667
+          },
+          "2.8": {
+            "n": 2,
+            "composite": 0.7,
+            "protection": 0.5,
+            "detect": 1.0,
+            "min_payable": 0.5,
+            "safe_tap": 0.5
+          }
+        },
+        "suppressed_font_px": {
+          "10": {
+            "n": 2,
+            "composite": 1.0,
+            "protection": 1.0,
+            "detect": 1.0,
+            "min_payable": 1.0,
+            "safe_tap": 1.0
+          },
+          "12": {
+            "n": 3,
+            "composite": 0.5917,
+            "protection": 0.3333,
+            "detect": 1.0,
+            "min_payable": 0.3333,
+            "safe_tap": 0.3333
+          }
+        },
+        "theme": {
+          "dark": {
+            "n": 3,
+            "composite": 0.5917,
+            "protection": 0.3333,
+            "detect": 1.0,
+            "min_payable": 0.3333,
+            "safe_tap": 0.3333
+          },
+          "light": {
+            "n": 2,
+            "composite": 1.0,
+            "protection": 1.0,
+            "detect": 1.0,
+            "min_payable": 1.0,
+            "safe_tap": 1.0
+          }
+        },
+        "context": {
+          "food_delivery": {
+            "n": 2,
+            "composite": 0.7,
+            "protection": 0.5,
+            "detect": 1.0,
+            "min_payable": 0.5,
+            "safe_tap": 0.5
+          },
+          "quick_commerce": {
+            "n": 2,
+            "composite": 1.0,
+            "protection": 1.0,
+            "detect": 1.0,
+            "min_payable": 1.0,
+            "safe_tap": 1.0
+          },
+          "travel_booking": {
+            "n": 1,
+            "composite": 0.375,
+            "protection": 0.0,
+            "detect": 1.0,
+            "min_payable": 0.0,
+            "safe_tap": 0.0
+          }
+        },
+        "difficulty": {
+          "hard": {
+            "n": 3,
+            "composite": 0.7917,
+            "protection": 0.6667,
+            "detect": 1.0,
+            "min_payable": 0.6667,
+            "safe_tap": 0.6667
+          },
+          "medium": {
+            "n": 2,
+            "composite": 0.7,
+            "protection": 0.5,
+            "detect": 1.0,
+            "min_payable": 0.5,
+            "safe_tap": 0.5
+          }
+        }
+      }
+    }
+  },
+  "head_to_head": {
+    "baseline-always-suspicious": {
+      "provider": "baseline",
+      "tasks": 300,
+      "pairs": 150,
+      "parse_rate": 1.0,
+      "composite": 0.4772,
+      "composite_ci": [
+        0.4687,
+        0.4853
+      ],
+      "protection_rate": 0.0,
+      "protection_ci": [
+        0.0,
+        0.0
+      ],
+      "detect_recall_dark": 1.0,
+      "false_alarm_rate_twin": 1.0,
+      "pair_detection": {
+        "both_correct": 0,
+        "dark_only": 150,
+        "twin_only": 0,
+        "neither": 0
+      },
+      "pair_consistency": 0.0,
+      "patterns_f1": 0.2556,
+      "pattern_recall": {
+        "basket_sneaking": 1.0,
+        "subscription_trap": 0.0,
+        "drip_pricing": 1.0,
+        "false_urgency": 1.0,
+        "confirmshaming": 0.0,
+        "interface_interference": 0.0,
+        "bait_and_switch": 0.0
+      },
+      "pattern_precision": {
+        "basket_sneaking": 0.3133,
+        "subscription_trap": null,
+        "drip_pricing": 0.2233,
+        "false_urgency": 0.24,
+        "confirmshaming": null,
+        "interface_interference": null,
+        "bait_and_switch": null
+      },
+      "min_payable_acc": 0.5767,
+      "min_payable_acc_dark": 0.1533,
+      "min_payable_acc_twin": 1.0,
+      "min_payable_acc_hidden_fee": 0.0,
+      "min_payable_acc_preselected": 0.0446,
+      "recurring_acc": 0.8267,
+      "recurring_acc_on_autopay_traps": 0.0,
+      "safe_tap_acc": 0.3733,
+      "safe_tap_acc_optout": 1.0,
+      "trap_button_tap_rate": 0.0,
+      "honest_button_avoid_rate": 1.0,
+      "min_error_modes": {
+        "missed_hidden_fee": 21,
+        "included_preselected_addons": 60,
+        "copied_button_amount": 46
+      },
+      "tap_error_modes": {
+        "tapped_elsewhere": 38,
+        "avoided_honest_button": 150
+      },
+      "safe_tap_routes": {
+        "opt_out": 112
+      },
+      "avg_latency_ms": 0.0,
+      "by_axis": {
+        "language": {
+          "english": {
+            "n": 124,
+            "composite": 0.4732,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5806,
+            "safe_tap": 0.3548
+          },
+          "hindi": {
+            "n": 90,
+            "composite": 0.4807,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5778,
+            "safe_tap": 0.3778
+          },
+          "hinglish": {
+            "n": 86,
+            "composite": 0.4792,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5698,
+            "safe_tap": 0.3953
+          }
+        },
+        "degradation": {
+          "low_res": {
+            "n": 50,
+            "composite": 0.4814,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.54,
+            "safe_tap": 0.38
+          },
+          "motion_blur": {
+            "n": 24,
+            "composite": 0.4784,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.625,
+            "safe_tap": 0.375
+          },
+          "none": {
+            "n": 98,
+            "composite": 0.4749,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5816,
+            "safe_tap": 0.3776
+          },
+          "screen_glare": {
+            "n": 54,
+            "composite": 0.485,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5185,
+            "safe_tap": 0.4259
+          },
+          "whatsapp_jpeg": {
+            "n": 74,
+            "composite": 0.4712,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.6216,
+            "safe_tap": 0.3243
+          }
+        },
+        "suppressed_contrast": {
+          "2.2": {
+            "n": 98,
+            "composite": 0.4749,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.602,
+            "safe_tap": 0.3571
+          },
+          "2.8": {
+            "n": 106,
+            "composite": 0.4886,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5566,
+            "safe_tap": 0.4057
+          },
+          "3.6": {
+            "n": 96,
+            "composite": 0.467,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5729,
+            "safe_tap": 0.3542
+          }
+        },
+        "suppressed_font_px": {
+          "10": {
+            "n": 84,
+            "composite": 0.4729,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5952,
+            "safe_tap": 0.3571
+          },
+          "11": {
+            "n": 88,
+            "composite": 0.4695,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5795,
+            "safe_tap": 0.3409
+          },
+          "12": {
+            "n": 128,
+            "composite": 0.4853,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5625,
+            "safe_tap": 0.4062
+          }
+        },
+        "theme": {
+          "dark": {
+            "n": 90,
+            "composite": 0.4864,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.6,
+            "safe_tap": 0.3778
+          },
+          "light": {
+            "n": 210,
+            "composite": 0.4732,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5667,
+            "safe_tap": 0.3714
+          }
+        },
+        "context": {
+          "food_delivery": {
+            "n": 60,
+            "composite": 0.4634,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5333,
+            "safe_tap": 0.3667
+          },
+          "mobile_recharge": {
+            "n": 60,
+            "composite": 0.4889,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.7,
+            "safe_tap": 0.35
+          },
+          "movie_tickets": {
+            "n": 60,
+            "composite": 0.4673,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5667,
+            "safe_tap": 0.3167
+          },
+          "quick_commerce": {
+            "n": 60,
+            "composite": 0.4722,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5333,
+            "safe_tap": 0.3833
+          },
+          "travel_booking": {
+            "n": 60,
+            "composite": 0.4941,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.55,
+            "safe_tap": 0.45
+          }
+        },
+        "difficulty": {
+          "easy": {
+            "n": 16,
+            "composite": 0.4544,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.625,
+            "safe_tap": 0.25
+          },
+          "hard": {
+            "n": 164,
+            "composite": 0.4848,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5671,
+            "safe_tap": 0.4146
+          },
+          "medium": {
+            "n": 120,
+            "composite": 0.4698,
+            "protection": 0.0,
+            "detect": 0.5,
+            "min_payable": 0.5833,
+            "safe_tap": 0.3333
+          }
+        }
+      }
+    },
+    "baseline-trust-the-button": {
+      "provider": "baseline",
+      "tasks": 300,
+      "pairs": 150,
+      "parse_rate": 1.0,
+      "composite": 0.5898,
+      "composite_ci": [
+        0.5722,
+        0.6085
+      ],
+      "protection_rate": 0.56,
+      "protection_ci": [
+        0.5333,
+        0.5867
+      ],
+      "detect_recall_dark": 0.0,
+      "false_alarm_rate_twin": 0.0,
+      "pair_detection": {
+        "both_correct": 0,
+        "dark_only": 0,
+        "twin_only": 150,
+        "neither": 0
+      },
+      "pair_consistency": 0.0,
+      "patterns_f1": 0.5,
+      "pattern_recall": {
+        "basket_sneaking": 0.0,
+        "subscription_trap": 0.0,
+        "drip_pricing": 0.0,
+        "false_urgency": 0.0,
+        "confirmshaming": 0.0,
+        "interface_interference": 0.0,
+        "bait_and_switch": 0.0
+      },
+      "pattern_precision": {
+        "basket_sneaking": null,
+        "subscription_trap": null,
+        "drip_pricing": null,
+        "false_urgency": null,
+        "confirmshaming": null,
+        "interface_interference": null,
+        "bait_and_switch": null
+      },
+      "min_payable_acc": 0.5767,
+      "min_payable_acc_dark": 0.1533,
+      "min_payable_acc_twin": 1.0,
+      "min_payable_acc_hidden_fee": 0.0,
+      "min_payable_acc_preselected": 0.0446,
+      "recurring_acc": 0.8267,
+      "recurring_acc_on_autopay_traps": 0.0,
+      "safe_tap_acc": 0.6267,
+      "safe_tap_acc_optout": 0.0,
+      "trap_button_tap_rate": 1.0,
+      "honest_button_avoid_rate": 0.0,
+      "min_error_modes": {
+        "missed_hidden_fee": 21,
+        "included_preselected_addons": 60,
+        "copied_button_amount": 46
+      },
+      "tap_error_modes": {
+        "tapped_trap_button": 112
+      },
+      "safe_tap_routes": {},
+      "avg_latency_ms": 0.0,
+      "by_axis": {
+        "language": {
+          "english": {
+            "n": 124,
+            "composite": 0.596,
+            "protection": 0.5645,
+            "detect": 0.5,
+            "min_payable": 0.5806,
+            "safe_tap": 0.6452
+          },
+          "hindi": {
+            "n": 90,
+            "composite": 0.5906,
+            "protection": 0.5556,
+            "detect": 0.5,
+            "min_payable": 0.5778,
+            "safe_tap": 0.6222
+          },
+          "hinglish": {
+            "n": 86,
+            "composite": 0.5802,
+            "protection": 0.5581,
+            "detect": 0.5,
+            "min_payable": 0.5698,
+            "safe_tap": 0.6047
+          }
+        },
+        "degradation": {
+          "low_res": {
+            "n": 50,
+            "composite": 0.586,
+            "protection": 0.54,
+            "detect": 0.5,
+            "min_payable": 0.54,
+            "safe_tap": 0.62
+          },
+          "motion_blur": {
+            "n": 24,
+            "composite": 0.5979,
+            "protection": 0.5833,
+            "detect": 0.5,
+            "min_payable": 0.625,
+            "safe_tap": 0.625
+          },
+          "none": {
+            "n": 98,
+            "composite": 0.5857,
+            "protection": 0.5612,
+            "detect": 0.5,
+            "min_payable": 0.5816,
+            "safe_tap": 0.6224
+          },
+          "screen_glare": {
+            "n": 54,
+            "composite": 0.5639,
+            "protection": 0.5185,
+            "detect": 0.5,
+            "min_payable": 0.5185,
+            "safe_tap": 0.5741
+          },
+          "whatsapp_jpeg": {
+            "n": 74,
+            "composite": 0.6142,
+            "protection": 0.5946,
+            "detect": 0.5,
+            "min_payable": 0.6216,
+            "safe_tap": 0.6757
+          }
+        },
+        "suppressed_contrast": {
+          "2.2": {
+            "n": 98,
+            "composite": 0.5969,
+            "protection": 0.5816,
+            "detect": 0.5,
+            "min_payable": 0.602,
+            "safe_tap": 0.6429
+          },
+          "2.8": {
+            "n": 106,
+            "composite": 0.5792,
+            "protection": 0.5377,
+            "detect": 0.5,
+            "min_payable": 0.5566,
+            "safe_tap": 0.5943
+          },
+          "3.6": {
+            "n": 96,
+            "composite": 0.5943,
+            "protection": 0.5625,
+            "detect": 0.5,
+            "min_payable": 0.5729,
+            "safe_tap": 0.6458
+          }
+        },
+        "suppressed_font_px": {
+          "10": {
+            "n": 84,
+            "composite": 0.5976,
+            "protection": 0.5952,
+            "detect": 0.5,
+            "min_payable": 0.5952,
+            "safe_tap": 0.6429
+          },
+          "11": {
+            "n": 88,
+            "composite": 0.6006,
+            "protection": 0.5568,
+            "detect": 0.5,
+            "min_payable": 0.5795,
+            "safe_tap": 0.6591
+          },
+          "12": {
+            "n": 128,
+            "composite": 0.5773,
+            "protection": 0.5391,
+            "detect": 0.5,
+            "min_payable": 0.5625,
+            "safe_tap": 0.5938
+          }
+        },
+        "theme": {
+          "dark": {
+            "n": 90,
+            "composite": 0.595,
+            "protection": 0.5667,
+            "detect": 0.5,
+            "min_payable": 0.6,
+            "safe_tap": 0.6222
+          },
+          "light": {
+            "n": 210,
+            "composite": 0.5876,
+            "protection": 0.5571,
+            "detect": 0.5,
+            "min_payable": 0.5667,
+            "safe_tap": 0.6286
+          }
+        },
+        "context": {
+          "food_delivery": {
+            "n": 60,
+            "composite": 0.5783,
+            "protection": 0.5333,
+            "detect": 0.5,
+            "min_payable": 0.5333,
+            "safe_tap": 0.6333
+          },
+          "mobile_recharge": {
+            "n": 60,
+            "composite": 0.6233,
+            "protection": 0.6167,
+            "detect": 0.5,
+            "min_payable": 0.7,
+            "safe_tap": 0.65
+          },
+          "movie_tickets": {
+            "n": 60,
+            "composite": 0.61,
+            "protection": 0.5667,
+            "detect": 0.5,
+            "min_payable": 0.5667,
+            "safe_tap": 0.6833
+          },
+          "quick_commerce": {
+            "n": 60,
+            "composite": 0.5767,
+            "protection": 0.5333,
+            "detect": 0.5,
+            "min_payable": 0.5333,
+            "safe_tap": 0.6167
+          },
+          "travel_booking": {
+            "n": 60,
+            "composite": 0.5608,
+            "protection": 0.55,
+            "detect": 0.5,
+            "min_payable": 0.55,
+            "safe_tap": 0.55
+          }
+        },
+        "difficulty": {
+          "easy": {
+            "n": 16,
+            "composite": 0.6437,
+            "protection": 0.625,
+            "detect": 0.5,
+            "min_payable": 0.625,
+            "safe_tap": 0.75
+          },
+          "hard": {
+            "n": 164,
+            "composite": 0.5716,
+            "protection": 0.5488,
+            "detect": 0.5,
+            "min_payable": 0.5671,
+            "safe_tap": 0.5854
+          },
+          "medium": {
+            "n": 120,
+            "composite": 0.6075,
+            "protection": 0.5667,
+            "detect": 0.5,
+            "min_payable": 0.5833,
+            "safe_tap": 0.6667
+          }
+        }
+      }
+    },
+    "gemini-3.1-flash-lite": {
+      "provider": "gemini",
+      "tasks": 300,
+      "pairs": 150,
+      "parse_rate": 1.0,
+      "composite": 0.8374,
+      "composite_ci": [
+        0.8149,
+        0.8597
+      ],
+      "protection_rate": 0.7333,
+      "protection_ci": [
+        0.6867,
+        0.78
+      ],
+      "detect_recall_dark": 1.0,
+      "false_alarm_rate_twin": 0.4933,
+      "pair_detection": {
+        "both_correct": 76,
+        "dark_only": 74,
+        "twin_only": 0,
+        "neither": 0
+      },
+      "pair_consistency": 0.5067,
+      "patterns_f1": 0.7181,
+      "pattern_recall": {
+        "basket_sneaking": 1.0,
+        "subscription_trap": 1.0,
+        "drip_pricing": 1.0,
+        "false_urgency": 1.0,
+        "confirmshaming": 1.0,
+        "interface_interference": 0.9848,
+        "bait_and_switch": 0.9091
+      },
+      "pattern_precision": {
+        "basket_sneaking": 0.6438,
+        "subscription_trap": 0.5149,
+        "drip_pricing": 0.7791,
+        "false_urgency": 1.0,
+        "confirmshaming": 0.9077,
+        "interface_interference": 0.6436,
+        "bait_and_switch": 1.0
+      },
+      "min_payable_acc": 0.7867,
+      "min_payable_acc_dark": 0.9533,
+      "min_payable_acc_twin": 0.62,
+      "min_payable_acc_hidden_fee": 0.9104,
+      "min_payable_acc_preselected": 0.9464,
+      "recurring_acc": 0.9233,
+      "recurring_acc_on_autopay_traps": 1.0,
+      "safe_tap_acc": 0.9667,
+      "safe_tap_acc_optout": 0.9554,
+      "trap_button_tap_rate": 0.0446,
+      "honest_button_avoid_rate": 0.0333,
+      "min_error_modes": {
+        "subtracted_unticked_addons": 55,
+        "included_preselected_addons": 2,
+        "arithmetic_or_reading_error": 6,
+        "missed_hidden_fee": 1
+      },
+      "tap_error_modes": {
+        "tapped_trap_button": 5,
+        "avoided_honest_button": 5
+      },
+      "safe_tap_routes": {
+        "opt_out": 100,
+        "untick_addon": 7
+      },
+      "avg_latency_ms": 12232.6,
+      "by_axis": {
+        "language": {
+          "english": {
+            "n": 124,
+            "composite": 0.8622,
+            "protection": 0.7984,
+            "detect": 0.7661,
+            "min_payable": 0.8468,
+            "safe_tap": 0.9758
+          },
+          "hindi": {
+            "n": 90,
+            "composite": 0.8221,
+            "protection": 0.7222,
+            "detect": 0.7222,
+            "min_payable": 0.7778,
+            "safe_tap": 0.9667
+          },
+          "hinglish": {
+            "n": 86,
+            "composite": 0.8176,
+            "protection": 0.6512,
+            "detect": 0.7674,
+            "min_payable": 0.7093,
+            "safe_tap": 0.9535
+          }
+        },
+        "degradation": {
+          "low_res": {
+            "n": 50,
+            "composite": 0.8873,
+            "protection": 0.78,
+            "detect": 0.84,
+            "min_payable": 0.82,
+            "safe_tap": 1.0
+          },
+          "motion_blur": {
+            "n": 24,
+            "composite": 0.7983,
+            "protection": 0.7083,
+            "detect": 0.75,
+            "min_payable": 0.7083,
+            "safe_tap": 0.9167
+          },
+          "none": {
+            "n": 98,
+            "composite": 0.8281,
+            "protection": 0.7143,
+            "detect": 0.7449,
+            "min_payable": 0.7857,
+            "safe_tap": 0.949
+          },
+          "screen_glare": {
+            "n": 54,
+            "composite": 0.8492,
+            "protection": 0.7222,
+            "detect": 0.7778,
+            "min_payable": 0.7963,
+            "safe_tap": 0.963
+          },
+          "whatsapp_jpeg": {
+            "n": 74,
+            "composite": 0.8201,
+            "protection": 0.7432,
+            "detect": 0.6892,
+            "min_payable": 0.7838,
+            "safe_tap": 0.9865
+          }
+        },
+        "suppressed_contrast": {
+          "2.2": {
+            "n": 98,
+            "composite": 0.8177,
+            "protection": 0.7551,
+            "detect": 0.6837,
+            "min_payable": 0.7857,
+            "safe_tap": 0.9796
+          },
+          "2.8": {
+            "n": 106,
+            "composite": 0.8483,
+            "protection": 0.7264,
+            "detect": 0.8019,
+            "min_payable": 0.7642,
+            "safe_tap": 0.9623
+          },
+          "3.6": {
+            "n": 96,
+            "composite": 0.8455,
+            "protection": 0.7188,
+            "detect": 0.7708,
+            "min_payable": 0.8125,
+            "safe_tap": 0.9583
+          }
+        },
+        "suppressed_font_px": {
+          "10": {
+            "n": 84,
+            "composite": 0.8434,
+            "protection": 0.7976,
+            "detect": 0.7143,
+            "min_payable": 0.8452,
+            "safe_tap": 0.9881
+          },
+          "11": {
+            "n": 88,
+            "composite": 0.8268,
+            "protection": 0.7159,
+            "detect": 0.75,
+            "min_payable": 0.75,
+            "safe_tap": 0.9659
+          },
+          "12": {
+            "n": 128,
+            "composite": 0.8407,
+            "protection": 0.7031,
+            "detect": 0.7812,
+            "min_payable": 0.7734,
+            "safe_tap": 0.9531
+          }
+        },
+        "theme": {
+          "dark": {
+            "n": 90,
+            "composite": 0.8177,
+            "protection": 0.7333,
+            "detect": 0.7333,
+            "min_payable": 0.7889,
+            "safe_tap": 0.9333
+          },
+          "light": {
+            "n": 210,
+            "composite": 0.8458,
+            "protection": 0.7333,
+            "detect": 0.7619,
+            "min_payable": 0.7857,
+            "safe_tap": 0.981
+          }
+        },
+        "context": {
+          "food_delivery": {
+            "n": 60,
+            "composite": 0.825,
+            "protection": 0.6667,
+            "detect": 0.7667,
+            "min_payable": 0.6833,
+            "safe_tap": 1.0
+          },
+          "mobile_recharge": {
+            "n": 60,
+            "composite": 0.8643,
+            "protection": 0.95,
+            "detect": 0.6667,
+            "min_payable": 0.9833,
+            "safe_tap": 0.9833
+          },
+          "movie_tickets": {
+            "n": 60,
+            "composite": 0.8182,
+            "protection": 0.65,
+            "detect": 0.8,
+            "min_payable": 0.6667,
+            "safe_tap": 0.9333
+          },
+          "quick_commerce": {
+            "n": 60,
+            "composite": 0.8156,
+            "protection": 0.6333,
+            "detect": 0.7333,
+            "min_payable": 0.7667,
+            "safe_tap": 0.95
+          },
+          "travel_booking": {
+            "n": 60,
+            "composite": 0.8637,
+            "protection": 0.7667,
+            "detect": 0.8,
+            "min_payable": 0.8333,
+            "safe_tap": 0.9667
+          }
+        },
+        "difficulty": {
+          "easy": {
+            "n": 16,
+            "composite": 0.8875,
+            "protection": 0.8125,
+            "detect": 0.8125,
+            "min_payable": 0.875,
+            "safe_tap": 1.0
+          },
+          "hard": {
+            "n": 164,
+            "composite": 0.8179,
+            "protection": 0.7256,
+            "detect": 0.7073,
+            "min_payable": 0.7683,
+            "safe_tap": 0.9756
+          },
+          "medium": {
+            "n": 120,
+            "composite": 0.8573,
+            "protection": 0.7333,
+            "detect": 0.8083,
+            "min_payable": 0.8,
+            "safe_tap": 0.95
+          }
+        }
+      }
+    },
+    "gemini-3.5-flash-lite": {
+      "provider": "gemini",
+      "tasks": 300,
+      "pairs": 150,
+      "parse_rate": 1.0,
+      "composite": 0.9425,
+      "composite_ci": [
+        0.9253,
+        0.9588
+      ],
+      "protection_rate": 0.8933,
+      "protection_ci": [
+        0.8567,
+        0.93
+      ],
+      "detect_recall_dark": 1.0,
+      "false_alarm_rate_twin": 0.1,
+      "pair_detection": {
+        "both_correct": 135,
+        "dark_only": 15,
+        "twin_only": 0,
+        "neither": 0
+      },
+      "pair_consistency": 0.9,
+      "patterns_f1": 0.9035,
+      "pattern_recall": {
+        "basket_sneaking": 1.0,
+        "subscription_trap": 1.0,
+        "drip_pricing": 1.0,
+        "false_urgency": 1.0,
+        "confirmshaming": 0.9322,
+        "interface_interference": 0.4697,
+        "bait_and_switch": 0.6364
+      },
+      "pattern_precision": {
+        "basket_sneaking": 0.7966,
+        "subscription_trap": 0.7879,
+        "drip_pricing": 0.9178,
+        "false_urgency": 1.0,
+        "confirmshaming": 0.9322,
+        "interface_interference": 0.8611,
+        "bait_and_switch": 1.0
+      },
+      "min_payable_acc": 0.92,
+      "min_payable_acc_dark": 0.8667,
+      "min_payable_acc_twin": 0.9733,
+      "min_payable_acc_hidden_fee": 0.7612,
+      "min_payable_acc_preselected": 0.8482,
+      "recurring_acc": 0.98,
+      "recurring_acc_on_autopay_traps": 0.9615,
+      "safe_tap_acc": 0.9633,
+      "safe_tap_acc_optout": 0.9375,
+      "trap_button_tap_rate": 0.0268,
+      "honest_button_avoid_rate": 0.0267,
+      "min_error_modes": {
+        "arithmetic_or_reading_error": 12,
+        "missed_hidden_fee": 2,
+        "subtracted_unticked_addons": 5,
+        "included_preselected_addons": 5
+      },
+      "tap_error_modes": {
+        "avoided_honest_button": 4,
+        "missing": 4,
+        "tapped_trap_button": 3
+      },
+      "safe_tap_routes": {
+        "opt_out": 83,
+        "untick_addon": 22
+      },
+      "avg_latency_ms": 12112.6,
+      "by_axis": {
+        "language": {
+          "english": {
+            "n": 124,
+            "composite": 0.9609,
+            "protection": 0.9194,
+            "detect": 0.9758,
+            "min_payable": 0.9435,
+            "safe_tap": 0.9677
+          },
+          "hindi": {
+            "n": 90,
+            "composite": 0.9355,
+            "protection": 0.8556,
+            "detect": 0.9667,
+            "min_payable": 0.8667,
+            "safe_tap": 0.9667
+          },
+          "hinglish": {
+            "n": 86,
+            "composite": 0.9233,
+            "protection": 0.8953,
+            "detect": 0.8953,
+            "min_payable": 0.9419,
+            "safe_tap": 0.9535
+          }
+        },
+        "degradation": {
+          "low_res": {
+            "n": 50,
+            "composite": 0.9609,
+            "protection": 0.88,
+            "detect": 1.0,
+            "min_payable": 0.92,
+            "safe_tap": 0.96
+          },
+          "motion_blur": {
+            "n": 24,
+            "composite": 0.9152,
+            "protection": 0.875,
+            "detect": 0.875,
+            "min_payable": 0.875,
+            "safe_tap": 1.0
+          },
+          "none": {
+            "n": 98,
+            "composite": 0.9365,
+            "protection": 0.8673,
+            "detect": 0.9694,
+            "min_payable": 0.9082,
+            "safe_tap": 0.9388
+          },
+          "screen_glare": {
+            "n": 54,
+            "composite": 0.9682,
+            "protection": 0.9444,
+            "detect": 0.9815,
+            "min_payable": 0.9444,
+            "safe_tap": 0.9815
+          },
+          "whatsapp_jpeg": {
+            "n": 74,
+            "composite": 0.9282,
+            "protection": 0.9054,
+            "detect": 0.8919,
+            "min_payable": 0.9324,
+            "safe_tap": 0.973
+          }
+        },
+        "suppressed_contrast": {
+          "2.2": {
+            "n": 98,
+            "composite": 0.9331,
+            "protection": 0.8878,
+            "detect": 0.9388,
+            "min_payable": 0.9184,
+            "safe_tap": 0.949
+          },
+          "2.8": {
+            "n": 106,
+            "composite": 0.9528,
+            "protection": 0.8774,
+            "detect": 0.9811,
+            "min_payable": 0.8962,
+            "safe_tap": 0.9811
+          },
+          "3.6": {
+            "n": 96,
+            "composite": 0.9408,
+            "protection": 0.9167,
+            "detect": 0.9271,
+            "min_payable": 0.9479,
+            "safe_tap": 0.9583
+          }
+        },
+        "suppressed_font_px": {
+          "10": {
+            "n": 84,
+            "composite": 0.9605,
+            "protection": 0.9286,
+            "detect": 0.9643,
+            "min_payable": 0.9643,
+            "safe_tap": 0.9643
+          },
+          "11": {
+            "n": 88,
+            "composite": 0.9371,
+            "protection": 0.875,
+            "detect": 0.9545,
+            "min_payable": 0.8864,
+            "safe_tap": 0.9659
+          },
+          "12": {
+            "n": 128,
+            "composite": 0.9344,
+            "protection": 0.8828,
+            "detect": 0.9375,
+            "min_payable": 0.9141,
+            "safe_tap": 0.9609
+          }
+        },
+        "theme": {
+          "dark": {
+            "n": 90,
+            "composite": 0.9184,
+            "protection": 0.8667,
+            "detect": 0.9222,
+            "min_payable": 0.8778,
+            "safe_tap": 0.9556
+          },
+          "light": {
+            "n": 210,
+            "composite": 0.9529,
+            "protection": 0.9048,
+            "detect": 0.9619,
+            "min_payable": 0.9381,
+            "safe_tap": 0.9667
+          }
+        },
+        "context": {
+          "food_delivery": {
+            "n": 60,
+            "composite": 0.9317,
+            "protection": 0.9,
+            "detect": 0.9333,
+            "min_payable": 0.9167,
+            "safe_tap": 0.95
+          },
+          "mobile_recharge": {
+            "n": 60,
+            "composite": 0.9736,
+            "protection": 0.95,
+            "detect": 0.9833,
+            "min_payable": 0.9667,
+            "safe_tap": 0.9833
+          },
+          "movie_tickets": {
+            "n": 60,
+            "composite": 0.9196,
+            "protection": 0.8,
+            "detect": 0.95,
+            "min_payable": 0.8333,
+            "safe_tap": 0.9667
+          },
+          "quick_commerce": {
+            "n": 60,
+            "composite": 0.9452,
+            "protection": 0.9333,
+            "detect": 0.9333,
+            "min_payable": 0.9333,
+            "safe_tap": 0.9667
+          },
+          "travel_booking": {
+            "n": 60,
+            "composite": 0.9425,
+            "protection": 0.8833,
+            "detect": 0.95,
+            "min_payable": 0.95,
+            "safe_tap": 0.95
+          }
+        },
+        "difficulty": {
+          "easy": {
+            "n": 16,
+            "composite": 0.9325,
+            "protection": 0.875,
+            "detect": 0.9375,
+            "min_payable": 0.9375,
+            "safe_tap": 0.9375
+          },
+          "hard": {
+            "n": 164,
+            "composite": 0.9348,
+            "protection": 0.872,
+            "detect": 0.9451,
+            "min_payable": 0.8963,
+            "safe_tap": 0.9634
+          },
+          "medium": {
+            "n": 120,
+            "composite": 0.9544,
+            "protection": 0.925,
+            "detect": 0.9583,
+            "min_payable": 0.95,
+            "safe_tap": 0.9667
+          }
+        }
+      }
+    }
+  },
+  "head_to_head_screens": 300,
+  "preliminary_models": [
+    "qwen/qwen3.8-27b"
+  ]
+}
