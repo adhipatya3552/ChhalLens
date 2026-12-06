@@ -11,7 +11,7 @@ All numbers come from `sample_outputs/evaluation_report.md` (regenerated offline
 ChhalLens is a visual task factory for Indian checkout and UPI dark patterns (CCPA Guidelines 2023). It renders realistic mobile checkouts in English, Hinglish and Hindi with headless Chromium. Every dark screen comes with an honest twin: the same purchase and layout, with each trick swapped for its honest version. The models must flag the patterns, compute the exact ₹ minimum (including fees hidden in fine print, excluding pre-ticked extras), spot UPI AutoPay charges, and say where to tap. The answer key is re-derived from the rendered DOM and rejected on any mismatch. Mutation testing catches 100% of 3,129 injected answer-key and grader bugs, including the bug our own v1 shipped with. On 300 screens, Gemini 3.5 Flash-Lite fully protects the user 89% of the time and 3.1 Flash-Lite 73%. The twins reverse the ranking that dark screens alone would give: 3.1 false-alarms on 49% of honest screens and subtracts never-ticked extras. Results are cached, so judges can reproduce them offline in Docker.
 
 ### Technology stack
-Python 3.12, Playwright + headless Chromium (rendering and DOM measurement), Pillow (photographic degradations), Pydantic, Groq SDK (Qwen 3.8 27B vision), Google GenAI SDK (Gemini 3.5 / 3.1 Flash-Lite), pandas / numpy / matplotlib (cluster-bootstrap analysis), Streamlit, pytest (89 tests), Docker.
+Python 3.12, Playwright + headless Chromium (rendering and DOM measurement), Pillow (photographic degradations), Pydantic, Groq SDK (Qwen 3.8 27B vision), Google GenAI SDK (Gemini 3.5 / 3.1 Flash-Lite), pandas / numpy / matplotlib (cluster-bootstrap analysis), Streamlit, pytest (90 tests), Docker.
 
 ---
 
@@ -56,7 +56,7 @@ Python · Playwright/Chromium · Pillow · Pydantic · Groq (Qwen 3.8 27B) · Go
 - Paths to scale: a CCPA dark-pattern audit service for Indian apps (render their checkout, run the same validator), a regression benchmark for AI shopping/payment agents, and multilingual UI-grounding data for model labs.
 
 **Slide 10: Deliverables**
-- GitHub repo: CLI, dashboard, Dockerfile, 89 tests.
+- GitHub repo: CLI, dashboard, Dockerfile, 90 tests.
 - 300 validated screens (150 pairs) with manifest, validation log and rejected candidates.
 - Mutation report, cached raw model responses, evaluation report, charts, FINDINGS.md.
 - TECHNICAL_REPORT.md, V1_POSTMORTEM.md, demo video.

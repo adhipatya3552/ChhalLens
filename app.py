@@ -119,7 +119,7 @@ with tab_pairs:
                 })
             with col:
                 st.subheader("Dark screen" if variant == "dark" else "Honest twin")
-                st.image(_overlay(t, answers), width="stretch")
+                st.image(_overlay(t, answers), width=380)
                 st.markdown(
                     f"**Answer key** · dark: `{gt.is_dark_pattern}` · patterns: `{', '.join(p.value for p in gt.patterns) or 'none'}`  \n"
                     f"minimum payable **₹{gt.min_payable_inr}** (button shows ₹{gt.displayed_cta_inr}, "
@@ -144,7 +144,8 @@ with tab_find:
         S = rep["models"]
         df = pd.DataFrame([
             {
-                "system": m, "provider": s["provider"], "screens": s["tasks"],
+                "system": m + (" (preliminary)" if m in rep.get("preliminary_models", []) else ""),
+                "provider": s["provider"], "screens": s["tasks"],
                 "composite": s["composite"], "user fully protected": s["protection_rate"],
                 "detects dark": s["detect_recall_dark"], "false alarm on twin": s["false_alarm_rate_twin"],
                 "pair consistency": s["pair_consistency"], "exact ₹ min": s["min_payable_acc"],

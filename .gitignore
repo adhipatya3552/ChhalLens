@@ -13,3 +13,7 @@ build/
 chat-history.md
 docker_build.log
 docker_run.log
+
+# large submission artifacts (video is submitted by link)
+submission/*.mp4
+submission/*.pptx

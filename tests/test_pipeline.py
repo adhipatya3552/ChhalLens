@@ -150,3 +150,17 @@ def test_baselines_expose_pair_design(tiny_dataset) -> None:
     twins = [r for r in sus if r.variant == "honest_twin"]
     assert all(r.detect == 0 for r in twins)  # always-suspicious false-alarms on every twin
     assert all(r.detect == 0 for r in trust if r.variant == "dark")  # trust-the-button misses every dark screen
+
+
+def test_report_on_small_dataset_is_not_all_preliminary(tiny_dataset, tmp_path) -> None:
+    """A dataset smaller than MIN_SCREENS must still produce a report (models with full coverage are not preliminary)."""
+    from chhallens.analyzer import write_report
+    from chhallens.evaluators import AlwaysSuspiciousBaseline, TrustTheButtonBaseline, load_cached, run_model
+
+    out, tasks = tiny_dataset
+    for m in (TrustTheButtonBaseline(), AlwaysSuspiciousBaseline()):
+        run_model(m, tasks, tmp_path, log=lambda *_: None)
+    write_report(tasks, load_cached(tmp_path), tmp_path)
+    rep = json.loads((tmp_path / "evaluation_report.json").read_text(encoding="utf-8"))
+    assert rep["preliminary_models"] == []
+    assert rep["head_to_head_screens"] == len(tasks)

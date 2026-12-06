@@ -28,7 +28,7 @@ ChhalLens generates realistic Indian mobile checkout screens (quick commerce, fo
 pip install -r requirements.txt
 playwright install chromium            # headless browser used for rendering
 
-python -m pytest -q                    # 89 tests
+python -m pytest -q                    # 90 tests
 python -m chhallens.cli generate --pairs 150 --seed 2026     # 300 screens + validation log
 python -m chhallens.cli mutate         # mutation-testing evidence
 cp .env.example .env                   # add GROQ_API_KEY / GEMINI_API_KEY

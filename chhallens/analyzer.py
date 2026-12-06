@@ -198,6 +198,9 @@ def _charts(df: pd.DataFrame, summary: dict, out: Path) -> list[str]:
     plt.close(fig)
     files.append("difficulty_axes.png")
 
+    if not models:
+        return files
+
     # 3. pattern recall heatmap
     mat = np.array([[summary[m]["pattern_recall"].get(p) if summary[m]["pattern_recall"].get(p) is not None else np.nan for p in PATTERNS] for m in models])
     fig, ax = plt.subplots(figsize=(10, 0.6 * len(models) + 1.6))
@@ -264,7 +267,9 @@ def write_report(tasks: list[Task], cached: list[dict], out_dir: str | Path) -> 
     # Models that answered fewer than MIN_SCREENS screens are reported as preliminary: they are kept in the
     # full-coverage table but left out of head-to-head, per-pattern and per-axis tables (n would be too small).
     cover = df.groupby("model").task_id.nunique()
-    preliminary = sorted(m for m, n in cover.items() if n < MIN_SCREENS)
+    # On a small dataset (fewer than MIN_SCREENS screens) a model that answered every screen is not preliminary.
+    need = min(MIN_SCREENS, len({t.task_id for t in tasks}))
+    preliminary = sorted(m for m, n in cover.items() if n < need)
     # Head-to-head: only the screens that every well-covered API model answered (fair comparison).
     api = df[(df.provider != "baseline") & ~df.model.isin(preliminary)]
     common: set[str] = set(df.task_id)
