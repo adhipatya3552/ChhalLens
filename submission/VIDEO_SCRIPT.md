@@ -1,6 +1,6 @@
 # Demo video: narration script
 
-`ChhalLens_demo.mp4`: 1920×1080, 3:24, synthetic voice (Windows SAPI, Zira) with burned-in captions.
+`ChhalLens_demo.mp4`: 1920×1080, 3:32, Indian-English male neural voice (Microsoft en-IN Prabhat, via edge-tts) with burned-in captions.
 To re-record with your own voice, read each block over the matching visual.
 
 ## 1. Title slide
